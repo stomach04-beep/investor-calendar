@@ -501,10 +501,15 @@ BEA_NEXT_YEAR = _bea_html(
 )
 
 
-def _fake_bea(monkeypatch, next_year: _FakeResponse) -> None:
+def _fake_bea(monkeypatch, next_year: _FakeResponse, this_year: _FakeResponse | None = None,
+              today: date = date(2026, 12, 1)) -> None:
+    """BEA の2ページと「今日」を差し替える（今日を固定しないと、日が進むだけで試験が壊れる）。"""
+    this_year = this_year or _FakeResponse(BEA_THIS_YEAR)
+
     def fake_get(url, **_kwargs):
-        return next_year if url == fs.BEA_NEXT_YEAR_URL else _FakeResponse(BEA_THIS_YEAR)
+        return next_year if url == fs.BEA_NEXT_YEAR_URL else this_year
     monkeypatch.setattr(fs.requests, "get", fake_get)
+    monkeypatch.setattr(fs, "_today", lambda: today)
 
 
 def test_bea_gdp_reads_next_year_page(monkeypatch):
@@ -532,7 +537,53 @@ def test_bea_next_year_missing_keeps_this_year(monkeypatch, next_year):
     """翌年ページが無くても、当年分は取得でき真値表フォールバックへ落ちないこと。"""
     _fake_bea(monkeypatch, next_year)
     assert [local_date(e) for e in fs.fetch_bea_pce()] == [date(2026, 12, 23)]
+    monkeypatch.setattr(fs, "_today", lambda: date(2026, 11, 20))   # GDP の次の公表が 11-25 の時点
     assert [e["id"] for e in fs.fetch_bea_gdp()] == ["us_gdp_2026q3_2nd"]
+
+
+# 年末は当年ページから表が消え、案内だけになる（2026-12-24 から2日続けて警告が出た）
+BEA_YEAR_END = "<p>See the 2027 schedule for upcoming releases.</p>"
+
+
+def _warnings(monkeypatch) -> list[str]:
+    """record_fetch_warning に渡った出どころを集める"""
+    got: list[str] = []
+    monkeypatch.setattr(fs, "record_fetch_warning", lambda source, _reason: got.append(source))
+    return got
+
+
+def test_bea_year_end_uses_next_year_page_without_warning(monkeypatch):
+    """当年ページに表が無くても、翌年ページから公式として読め、警告を出さないこと。"""
+    got = _warnings(monkeypatch)
+    _fake_bea(monkeypatch, _FakeResponse(BEA_NEXT_YEAR), _FakeResponse(BEA_YEAR_END), date(2026, 12, 25))
+    assert {local_date(e) for e in fs.fetch_bea_pce()} == {date(2027, 1, 28)}
+    assert set(by_id(fs.fetch_bea_gdp())) == {"us_gdp_2026q4_adv", "us_gdp_2026q4_2nd", "us_gdp_2027q1_adv"}
+    assert got == []
+
+
+@pytest.mark.parametrize("this_year,next_year", [
+    (_FakeResponse(BEA_YEAR_END), _FakeResponse("<p>no table</p>")),      # 両方とも表なし
+    (_FakeResponse("", status_code=500), _FakeResponse(BEA_NEXT_YEAR)),    # 当年ページが取れない
+    (_FakeResponse(BEA_YEAR_END), _FakeResponse(_bea_html(("April 29 8:30 AM", "Something Else")))),  # 該当行0件
+    (_FakeResponse(BEA_YEAR_END), _FakeResponse(_bea_html(                 # 次の公表（1月28日）の行だけ欠けた
+        ("February 25 8:30 AM", "Personal Income and Outlays, January 2027"),
+        ("February 25 8:30 AM", "GDP (Second Estimate), 4th Quarter and Year 2026")))),
+])
+def test_bea_real_breakage_still_warns(monkeypatch, this_year, next_year):
+    """本当に読めない・一部が欠けた日は、これまでどおり真値表に落ちて警告すること。"""
+    got = _warnings(monkeypatch)
+    _fake_bea(monkeypatch, next_year, this_year, date(2026, 12, 25))
+    assert date(2027, 1, 28) in {local_date(e) for e in fs.fetch_bea_pce()}
+    assert "us_gdp_2026q4_adv" in by_id(fs.fetch_bea_gdp())
+    assert got == ["fetch_schedules[PCE]", "fetch_schedules[GDP]"]
+
+
+def test_bea_moved_date_is_not_missing(monkeypatch):
+    """BEA が次の公表の日付を動かしただけなら、欠けと数えないこと（キーで見る）。"""
+    monkeypatch.setattr(fs, "_today", lambda: date(2026, 12, 25))
+    truth = {(2026, 12): date(2027, 1, 28)}
+    assert fs.next_release_missing("PCE", truth, [((2026, 12), date(2027, 2, 3))]) is None
+    assert fs.next_release_missing("PCE", truth, [((2027, 1), date(2027, 2, 25))]) == (2026, 12)
 
 
 def test_truth_fallback_covers_2027(monkeypatch):

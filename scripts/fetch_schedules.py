@@ -647,22 +647,57 @@ def bea_next_year_rows() -> list:
         return []
 
 
+def bea_schedule_rows(label: str) -> list | None:
+    """
+    BEA の当年ページと翌年ページの表の行をまとめて返す（PCE・GDP 共用）。読めなければ None。
+
+    年末は当年の公表が全部終わり、当年ページは HTTP 200 のまま表が消えて「翌年の日程を見よ」の
+    案内だけになる（2026-12-24 から）。表が無いだけで失敗とせず、翌年ページの行があれば続ける。
+    当年ページが 200 以外のとき・両方に表が無いときは、これまでどおり失敗（None）とする。
+    """
+    r = requests.get(BEA_URL, timeout=30, headers={"User-Agent": USER_AGENT})
+    if r.status_code != 200:
+        log(f"  fetch_schedules[{label}]: BEA HTTP {r.status_code} → 真値表フォールバック")
+        return None
+    table = BeautifulSoup(r.text, "html.parser").find("table")
+    rows = (list(table.find_all("tr")) if table is not None else []) + bea_next_year_rows()
+    if not rows:
+        log(f"  fetch_schedules[{label}]: BEAの当年・翌年ページのどちらにもテーブルなし → 真値表フォールバック")
+        return None
+    if table is None:
+        log(f"  fetch_schedules[{label}]: BEA当年ページに表なし（年末は正常）→ 翌年ページの行で続行")
+    return rows
+
+
+def _today() -> date:
+    """今日の日付（試験で差し替えるため関数にしてある）。"""
+    return date.today()
+
+
+def next_release_missing(category: str, truth: dict, pairs: list[tuple[tuple, date]]) -> tuple | None:
+    """
+    手元の表（真値表＋控え）で「今日より後の、いちばん近い公表」が公式から読めた中に無ければ、そのキーを返す。
+
+    ページの作りが変わって一部の行だけ読めなくなったことに気づくための確認（2026-12-25）。
+    日付でなくキー（対象月・四半期）で見るので、BEA が日程を動かしただけなら当たらない。
+    """
+    upcoming = {k: d for k, d in fallback_table(category, truth).items() if d > _today()}
+    if not upcoming:
+        return None
+    nearest = min(upcoming, key=lambda k: upcoming[k])
+    return None if nearest in {k for k, _d in pairs} else nearest
+
+
 def fetch_bea_pce() -> list[dict]:
     """BEA公式スケジュールから Personal Income and Outlays の公表日を抽出する。"""
     events: list[dict] = []
     pairs: list[tuple[tuple, date]] = []   # 控えに保存する (対象月, 公表日)
     try:
-        r = requests.get(BEA_URL, timeout=30, headers={"User-Agent": USER_AGENT})
-        if r.status_code != 200:
-            log(f"  fetch_schedules[PCE]: BEA HTTP {r.status_code} → 真値表フォールバック")
-            return pce_fallback()
-        soup = BeautifulSoup(r.text, "html.parser")
-        table = soup.find("table")
-        if table is None:
-            log("  fetch_schedules[PCE]: BEAにテーブルなし → 真値表フォールバック")
+        rows = bea_schedule_rows("PCE")
+        if rows is None:
             return pce_fallback()
 
-        for tr in list(table.find_all("tr")) + bea_next_year_rows():
+        for tr in rows:
             cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
             if len(cells) < 3:
                 continue
@@ -696,6 +731,10 @@ def fetch_bea_pce() -> list[dict]:
 
         if not events:
             log("  fetch_schedules[PCE]: BEAから抽出ゼロ → 真値表フォールバック")
+            return pce_fallback()
+        lost = next_release_missing("PCE", US_PCE_TRUTH, pairs)
+        if lost is not None:
+            log(f"  fetch_schedules[PCE]: 次の公表（対象 {_key_to_str(lost)}）がBEAの表に無い → 真値表フォールバック")
             return pce_fallback()
         log(f"  fetch_schedules[PCE]: BEA公式から {len(events)} 件取得")
         remember_official("PCE", pairs)
@@ -1169,19 +1208,13 @@ def gdp_fallback() -> list[dict]:
 def fetch_bea_gdp() -> list[dict]:
     """BEA公式スケジュールから Gross Domestic Product の公表日を抽出する。"""
     try:
-        r = requests.get(BEA_URL, timeout=30, headers={"User-Agent": USER_AGENT})
-        if r.status_code != 200:
-            log(f"  fetch_schedules[GDP]: BEA HTTP {r.status_code} → 真値表フォールバック")
-            return gdp_fallback()
-        soup = BeautifulSoup(r.text, "html.parser")
-        table = soup.find("table")
-        if table is None:
-            log("  fetch_schedules[GDP]: BEAにテーブルなし → 真値表フォールバック")
+        rows = bea_schedule_rows("GDP")
+        if rows is None:
             return gdp_fallback()
 
         events: list[dict] = []
         pairs: list[tuple[tuple, date]] = []   # 控えに保存する ((年, 四半期, 種別), 公表日)
-        for tr in list(table.find_all("tr")) + bea_next_year_rows():
+        for tr in rows:
             cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
             if len(cells) < 3:
                 continue
@@ -1223,6 +1256,10 @@ def fetch_bea_gdp() -> list[dict]:
 
         if not events:
             log("  fetch_schedules[GDP]: BEAから抽出ゼロ → 真値表フォールバック")
+            return gdp_fallback()
+        lost = next_release_missing("GDP", US_GDP_TRUTH, pairs)
+        if lost is not None:
+            log(f"  fetch_schedules[GDP]: 次の公表（対象 {_key_to_str(lost)}）がBEAの表に無い → 真値表フォールバック")
             return gdp_fallback()
         log(f"  fetch_schedules[GDP]: BEA公式から {len(events)} 件取得")
         remember_official("GDP", pairs)

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-25T01:38:40Z",
+  "generated_at": "2026-12-26T01:33:40Z",
   "covered_years": [
     2021,
     2022,
@@ -6185,7 +6185,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.3%（2025年8月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_fomc_2025-09-17",
@@ -6380,7 +6380,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": "非農業部門雇用者数 前月比+7.6万人 / 失業率 4.4%（2025年9月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2025-11-21",
@@ -6410,7 +6410,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.1%（2025年9月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_beige_2025-11-26",
@@ -6485,7 +6485,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": "非農業部門雇用者数 前月比+4.1万人 / 失業率 4.5%（2025年11月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2025-11-07",
@@ -6500,7 +6500,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": "非農業部門雇用者数 前月比-14.0万人（2025年10月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_retail_2025-10",
@@ -6515,7 +6515,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比-0.0%（2025年10月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_cpi_2025-12-18",
@@ -6530,7 +6530,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": "CPI 前年比+2.7% / コア+2.6%（2025年11月分）",
-      "date_stable_days": 78
+      "date_stable_days": 79
     },
     {
       "id": "jp_cpi_2025-12-19",
@@ -6635,7 +6635,7 @@
       "description": "東証年初取引日。NISA年間枠リセット。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_ism_mfg_2025-12",
@@ -6680,7 +6680,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": "非農業部門雇用者数 前月比-1.7万人 / 失業率 4.4%（2025年12月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_earnings_2026-01-14",
@@ -6725,7 +6725,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.7%（2025年11月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_beige_2026-01-14",
@@ -6800,7 +6800,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 78
+      "date_stable_days": 79
     },
     {
       "id": "us_ism_mfg_2026-01",
@@ -6860,7 +6860,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.1%（2025年12月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2026-02-06",
@@ -6875,7 +6875,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": "非農業部門雇用者数 前月比+16.0万人 / 失業率 4.3%（2026年1月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_cpi_2026-02-11",
@@ -6905,7 +6905,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_fomc_minutes_2026-02-18",
@@ -6950,7 +6950,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": "PCE 前年比+2.9% / コア+3.0%（2025年12月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ppi_2026-02-27",
@@ -7025,7 +7025,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比-0.6%（2026年1月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2026-03-06",
@@ -7055,7 +7055,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_cpi_2026-03-11",
@@ -7100,7 +7100,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": "PCE 前年比+2.9% / コア+3.1%（2026年1月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_higan_zoko_2026",
@@ -7145,7 +7145,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 78
+      "date_stable_days": 79
     },
     {
       "id": "us_fomc_2026-03-18",
@@ -7205,7 +7205,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "jp_exdiv_2026-03-27",
@@ -7220,7 +7220,7 @@
       "description": "配当・株主優待の権利確定。NISA高配当株仕込みの最重要日。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "jp_tankan_2026-04-01",
@@ -7235,7 +7235,7 @@
       "description": "企業短期経済観測調査。企業マインドの最重要指標。",
       "source_url": "https://www.boj.or.jp/statistics/tk/",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_retail_2026-02",
@@ -7250,7 +7250,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.9%（2026年2月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2026-03",
@@ -7325,7 +7325,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": "PCE 前年比+2.9% / コア+3.0%（2026年2月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_cpi_2026-04-13",
@@ -7400,7 +7400,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+1.7%（2026年3月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2026-04-24",
@@ -7415,7 +7415,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "jp_boj_2026-04-28",
@@ -7460,7 +7460,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": "PCE 前年比+3.5% / コア+3.2%（2026年3月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_sell_in_may_2026",
@@ -7520,7 +7520,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": "非農業部門雇用者数 前月比+14.8万人 / 失業率 4.3%（2026年4月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_cpi_2026-05-11",
@@ -7565,7 +7565,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.4%（2026年4月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_gdp_2026-05-19",
@@ -7580,7 +7580,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_fomc_minutes_2026-05-20",
@@ -7625,7 +7625,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": "PCE 前年比+3.8% / コア+3.3%（2026年4月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2026-05",
@@ -7700,7 +7700,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "nintendo_direct_2026-06-09",
@@ -7790,7 +7790,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.9%（2026年5月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_fomc_2026-06-17",
@@ -7865,7 +7865,7 @@
       "description": "配当・株主優待の権利確定。NISA高配当株仕込みの最重要日。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "jp_tankan_2026-07-01",
@@ -7880,7 +7880,7 @@
       "description": "企業短期経済観測調査。企業マインドの最重要指標。",
       "source_url": "https://www.boj.or.jp/statistics/tk/",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_ism_mfg_2026-06",
@@ -8045,7 +8045,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.2%（2026年6月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_eia_2026-07-17",
@@ -8075,7 +8075,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/kouhyou/e-stat_cpi.xml",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_tariff_sec122_expiry_2026-07-24",
@@ -8315,7 +8315,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比-0.6%（2026年7月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_gdp_2026-08-17",
@@ -8330,7 +8330,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_eia_2026-08-14",
@@ -8540,7 +8540,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "nintendo_direct_2026-09-09",
@@ -8630,7 +8630,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+1.2%（2026年8月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_eia_2026-09-11",
@@ -8735,7 +8735,7 @@
       "description": "配当・株主優待の権利確定。NISA高配当株仕込みの最重要日。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "jp_food_tax_outline_2026-09",
@@ -8810,7 +8810,7 @@
       "description": "企業短期経済観測調査。企業マインドの最重要指標。",
       "source_url": "https://www.boj.or.jp/statistics/tk/",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_ism_mfg_2026-09",
@@ -8945,7 +8945,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.8%（2026年9月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ppi_2026-10-14",
@@ -9020,7 +9020,7 @@
       "description": "任天堂によるインディーゲーム紹介番組「Indie World 2026.10.28」が10月28日23時より配信決...（放送 23:00 JST）。\n放送は東証の引け後なので、株価の反応は「翌営業日」。放送日の引けがイベント直前の値段になる。\n任天堂(7974)はダイレクト直後に動く。検証110bの実測では夜22〜23時放送の本体ダイレクト8回で、放送後最初の引けの株価が平均-2.00%・下落7/8回。ただし標本8件の事後仕様のため前向き検証中（検証110c）で、実弾は入れない方針。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 58
+      "date_stable_days": 59
     },
     {
       "id": "us_eia_2026-10-23",
@@ -9140,7 +9140,7 @@
       "description": "投票日は11/3（米国時間）。時刻は東部の主な投票締切の目安で、日本時間11/4朝から開票が進む。下院は民主党優勢、上院は接戦（10月中旬時点）。過去は選挙後〜翌3月に日米株が上がりやすい一方、与党が下院多数派を失った年は日経平均の上昇が限定的。",
       "source_url": "https://media.monex.co.jp/articles/-/30222",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2026-10",
@@ -9245,7 +9245,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/kouhyou/kouhyou_top.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_retail_2026-10",
@@ -9260,7 +9260,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": "小売売上高 前月比+0.2%（2026年10月分）",
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_eia_2026-11-13",
@@ -9440,7 +9440,7 @@
       "description": "内閣府発表。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/kouhyou/kouhyou_top.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_eia_2026-12-04",
@@ -9515,7 +9515,7 @@
       "description": "企業短期経済観測調査。企業マインドの最重要指標。",
       "source_url": "https://www.boj.or.jp/statistics/tk/",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_ppi_2026-12-14",
@@ -9635,7 +9635,7 @@
       "description": "映画『ゼルダの伝説』のNintendo Directが12月22日23時より配信決定！初公開の映像で、初めて実写映...（放送 23:00 JST）。\n放送は東証の引け後なので、株価の反応は「翌営業日」。放送日の引けがイベント直前の値段になる。\n任天堂(7974)はダイレクト直後に動く。検証110bの実測では夜22〜23時放送の本体ダイレクト8回で、放送後最初の引けの株価が平均-2.00%・下落7/8回。ただし標本8件の事後仕様のため前向き検証中（検証110c）で、実弾は入れない方針。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 6
+      "date_stable_days": 7
     },
     {
       "id": "us_pce_2026-12-24",
@@ -9710,7 +9710,7 @@
       "description": "配当・株主優待の権利確定。NISA高配当株仕込みの最重要日。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "jp_market_2026-12-31",
@@ -9725,7 +9725,7 @@
       "description": "東証年最終取引日。年内最終売買。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_eia_2026-12-25",
@@ -9785,7 +9785,7 @@
       "description": "東証の営業日カレンダーから計算。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "anomaly_jp_january_effect_2027",
@@ -9875,7 +9875,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_eia_2027-01-08",
@@ -9890,7 +9890,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-01-08 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 97
+      "date_stable_days": 98
     },
     {
       "id": "us_beige_2027-01-13",
@@ -9920,7 +9920,7 @@
       "description": "JPモルガン等の大手金融機関の決算で実質的にシーズン開始。マグニフィセント7決算は2-3週後。JPモルガンは寄り付き前（米東部7時ごろ）に発表。日付は見込み（JPモルガンの決算日が公表されたら直す）。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_ppi_2027-01-14",
@@ -9935,7 +9935,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2026-12",
@@ -9950,7 +9950,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_eia_2027-01-15",
@@ -9965,7 +9965,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-01-15 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。 ※Martin Luther King Jr. Dayのため通常の水曜から繰り下げ（公式スケジュールによる確定日）。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 43
+      "date_stable_days": 44
     },
     {
       "id": "jp_cpi_2027-01-22",
@@ -9995,7 +9995,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-01-22 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 84
+      "date_stable_days": 85
     },
     {
       "id": "us_fomc_2027-01-27",
@@ -10025,7 +10025,7 @@
       "description": "米実質GDP成長率（前期比年率）の速報値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-01-28",
@@ -10040,7 +10040,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_ism_mfg_2027-01",
@@ -10100,7 +10100,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-01-29 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 78
+      "date_stable_days": 79
     },
     {
       "id": "us_nfp_2027-02-05",
@@ -10130,7 +10130,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-02-05 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 70
+      "date_stable_days": 71
     },
     {
       "id": "us_cpi_2027-02-11",
@@ -10145,7 +10145,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_ppi_2027-02-12",
@@ -10160,7 +10160,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "jp_gdp_2026q4_1st",
@@ -10175,7 +10175,7 @@
       "description": "内閣府 四半期別GDP速報。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/kouhyou/kouhyou_top.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_retail_2027-01",
@@ -10190,7 +10190,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_fomc_minutes_2027-02-17",
@@ -10220,7 +10220,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-02-12 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。 ※President's Dayのため通常の水曜から繰り下げ（公式スケジュールによる確定日）。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 43
+      "date_stable_days": 44
     },
     {
       "id": "jp_cpi_2027-02-19",
@@ -10250,7 +10250,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-02-19 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 58
+      "date_stable_days": 59
     },
     {
       "id": "us_gdp_2026q4_2nd",
@@ -10265,7 +10265,7 @@
       "description": "米実質GDP成長率（前期比年率）の改定値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-02-25",
@@ -10280,7 +10280,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_ism_mfg_2027-02",
@@ -10325,7 +10325,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-02-26 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 51
+      "date_stable_days": 52
     },
     {
       "id": "us_beige_2027-03-03",
@@ -10370,7 +10370,7 @@
       "description": "内閣府 四半期別GDP速報。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/kouhyou/kouhyou_top.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_cpi_2027-03-10",
@@ -10385,7 +10385,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_eia_2027-03-05",
@@ -10400,7 +10400,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-03-05 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 44
+      "date_stable_days": 45
     },
     {
       "id": "us_ppi_2027-03-12",
@@ -10415,7 +10415,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2027-02",
@@ -10430,7 +10430,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_eia_2027-03-12",
@@ -10445,7 +10445,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-03-12 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 37
+      "date_stable_days": 38
     },
     {
       "id": "us_fomc_2027-03-17",
@@ -10505,7 +10505,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-03-19 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 31
+      "date_stable_days": 32
     },
     {
       "id": "jp_exdiv_2027-03",
@@ -10520,7 +10520,7 @@
       "description": "東証の営業日カレンダーから計算。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_pce_2027-03-31",
@@ -10535,7 +10535,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_eia_2027-03-26",
@@ -10550,7 +10550,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-03-26 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 24
+      "date_stable_days": 25
     },
     {
       "id": "jp_food_tax_start_2027-04",
@@ -10580,7 +10580,7 @@
       "description": "日本銀行 全国企業短期経済観測調査。",
       "source_url": "https://www.boj.or.jp/statistics/tk/",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_ism_mfg_2027-03",
@@ -10640,7 +10640,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-04-02 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 17
+      "date_stable_days": 18
     },
     {
       "id": "us_fomc_minutes_2027-04-07",
@@ -10670,7 +10670,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_ppi_2027-04-14",
@@ -10685,7 +10685,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_eia_2027-04-09",
@@ -10700,7 +10700,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-04-09 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 10
+      "date_stable_days": 11
     },
     {
       "id": "us_beige_2027-04-14",
@@ -10730,7 +10730,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_eia_2027-04-16",
@@ -10745,7 +10745,7 @@
       "description": "米エネルギー情報局(EIA)の週次石油在庫統計（対象週: 2027-04-16 まで）。原油・ガソリン・留出油の在庫増減が発表され、原油(WTI)価格が最も素直に反応する定例イベント。",
       "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
       "result": null,
-      "date_stable_days": 2
+      "date_stable_days": 3
     },
     {
       "id": "jp_cpi_2027-04-23",
@@ -10790,7 +10790,7 @@
       "description": "米実質GDP成長率（前期比年率）の速報値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-04-29",
@@ -10805,7 +10805,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "anomaly_jp_sell_in_may_2027",
@@ -10880,7 +10880,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_ppi_2027-05-13",
@@ -10895,7 +10895,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2027-04",
@@ -10910,7 +10910,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_fomc_minutes_2027-05-19",
@@ -10970,7 +10970,7 @@
       "description": "米実質GDP成長率（前期比年率）の改定値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-05-27",
@@ -10985,7 +10985,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_ism_mfg_2027-05",
@@ -11045,7 +11045,7 @@
       "description": "内閣府 四半期別GDP速報。",
       "source_url": "https://www.esri.cao.go.jp/jp/sna/kouhyou/kouhyou_top.html",
       "result": null,
-      "date_stable_days": 39
+      "date_stable_days": 40
     },
     {
       "id": "us_fomc_2027-06-09",
@@ -11075,7 +11075,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_ppi_2027-06-11",
@@ -11090,7 +11090,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2027-05",
@@ -11105,7 +11105,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2027-06-18",
@@ -11135,7 +11135,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "jp_exdiv_2027-06",
@@ -11150,7 +11150,7 @@
       "description": "東証の営業日カレンダーから計算。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_fomc_minutes_2027-06-30",
@@ -11166,6 +11166,21 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "result": null,
       "date_stable_days": 99
+    },
+    {
+      "id": "jp_tankan_2027-06",
+      "title": "日銀短観 (6月調査)",
+      "category": "TANKAN",
+      "country": "JP",
+      "datetime_utc": "2027-06-30T23:50:00Z",
+      "datetime_local": "2027-07-01T08:50:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "importance": 2,
+      "is_estimated": false,
+      "description": "日本銀行 全国企業短期経済観測調査。",
+      "source_url": "https://www.boj.or.jp/statistics/tk/",
+      "result": null,
+      "date_stable_days": 0
     },
     {
       "id": "us_ism_mfg_2027-06",
@@ -11240,7 +11255,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_beige_2027-07-14",
@@ -11270,7 +11285,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2027-06",
@@ -11285,7 +11300,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2027-07-23",
@@ -11330,7 +11345,7 @@
       "description": "米実質GDP成長率（前期比年率）の速報値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-07-29",
@@ -11345,7 +11360,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_ism_mfg_2027-07",
@@ -11405,7 +11420,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_cpi_2027-08-11",
@@ -11420,7 +11435,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "anomaly_jp_natsugare_2027",
@@ -11450,7 +11465,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_fomc_minutes_2027-08-18",
@@ -11495,7 +11510,7 @@
       "description": "米実質GDP成長率（前期比年率）の改定値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-08-25",
@@ -11510,7 +11525,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "anomaly_us_september_effect_2027",
@@ -11600,7 +11615,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_cpi_2027-09-14",
@@ -11615,7 +11630,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_fomc_2027-09-15",
@@ -11645,7 +11660,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2027-09-17",
@@ -11675,7 +11690,7 @@
       "description": "東証の営業日カレンダーから計算。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_pce_2027-09-30",
@@ -11690,7 +11705,22 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
+    },
+    {
+      "id": "jp_tankan_2027-09",
+      "title": "日銀短観 (9月調査)",
+      "category": "TANKAN",
+      "country": "JP",
+      "datetime_utc": "2027-09-30T23:50:00Z",
+      "datetime_local": "2027-10-01T08:50:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "importance": 2,
+      "is_estimated": false,
+      "description": "日本銀行 全国企業短期経済観測調査。",
+      "source_url": "https://www.boj.or.jp/statistics/tk/",
+      "result": null,
+      "date_stable_days": 0
     },
     {
       "id": "us_ism_mfg_2027-09",
@@ -11750,7 +11780,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_beige_2027-10-13",
@@ -11780,7 +11810,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2027-09",
@@ -11795,7 +11825,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ppi_2027-10-15",
@@ -11810,7 +11840,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "jp_cpi_2027-10-22",
@@ -11855,7 +11885,7 @@
       "description": "米実質GDP成長率（前期比年率）の速報値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-10-28",
@@ -11870,7 +11900,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "anomaly_jp_halloween_2027",
@@ -11930,7 +11960,7 @@
       "description": "地区連銀経済報告（Beige Book）。FOMC会合の2週間前(水)14:00 ET公表。全12地区の景況感まとめで、利上げ/利下げ判断の地ならし材料。",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm",
       "result": null,
-      "date_stable_days": 43
+      "date_stable_days": 44
     },
     {
       "id": "us_nfp_2027-11-05",
@@ -11960,7 +11990,7 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_ppi_2027-11-12",
@@ -11975,7 +12005,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "us_retail_2027-10",
@@ -11990,7 +12020,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_fomc_2027-11-17",
@@ -12005,7 +12035,7 @@
       "description": "2日目14:00 ET発表、議長会見14:30 ET。",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "result": null,
-      "date_stable_days": 43
+      "date_stable_days": 44
     },
     {
       "id": "us_fomc_minutes_2027-11-17",
@@ -12050,7 +12080,7 @@
       "description": "米実質GDP成長率（前期比年率）の改定値。速報値は四半期終了の約1ヶ月後に公表され、サプライズで相場が動きやすい。",
       "source_url": "https://www.bea.gov/data/gdp/gross-domestic-product",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_pce_2027-11-24",
@@ -12065,7 +12095,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "us_beige_2027-11-24",
@@ -12140,7 +12170,7 @@
       "description": "FOMC議事要旨（Minutes）。会合の3週間後(水)14:00 ET公表。利上げ/利下げ議論の内訳が分かり、タカ派/ハト派サプライズで相場が動くことがある。",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "result": null,
-      "date_stable_days": 43
+      "date_stable_days": 44
     },
     {
       "id": "us_fomc_2027-12-08",
@@ -12170,7 +12200,22 @@
       "description": "消費者物価指数。FRB利下げ織り込みに直結。",
       "source_url": "https://www.bls.gov/cpi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
+    },
+    {
+      "id": "jp_tankan_2027-12",
+      "title": "日銀短観 (12月調査)",
+      "category": "TANKAN",
+      "country": "JP",
+      "datetime_utc": "2027-12-12T23:50:00Z",
+      "datetime_local": "2027-12-13T08:50:00+09:00",
+      "timezone": "Asia/Tokyo",
+      "importance": 2,
+      "is_estimated": false,
+      "description": "日本銀行 全国企業短期経済観測調査。",
+      "source_url": "https://www.boj.or.jp/statistics/tk/",
+      "result": null,
+      "date_stable_days": 0
     },
     {
       "id": "us_retail_2027-11",
@@ -12185,7 +12230,7 @@
       "description": "米国の小売・飲食サービス売上高（前月比）。米経済の約7割を占める個人消費の強さを測る速報。CPI級に相場が動く月もある。",
       "source_url": "https://www.census.gov/retail/",
       "result": null,
-      "date_stable_days": 65
+      "date_stable_days": 66
     },
     {
       "id": "us_ppi_2027-12-15",
@@ -12200,7 +12245,7 @@
       "description": "生産者物価指数。卸売段階のインフレ先行指標。",
       "source_url": "https://www.bls.gov/ppi/",
       "result": null,
-      "date_stable_days": 74
+      "date_stable_days": 75
     },
     {
       "id": "jp_cpi_2027-12-17",
@@ -12230,7 +12275,7 @@
       "description": "個人消費支出物価指数。FRBが最重視するインフレ指標。",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
       "result": null,
-      "date_stable_days": 52
+      "date_stable_days": 53
     },
     {
       "id": "anomaly_us_santa_rally_2027",
@@ -12275,7 +12320,7 @@
       "description": "東証の営業日カレンダーから計算。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "us_fomc_minutes_2027-12-29",
@@ -12305,7 +12350,7 @@
       "description": "東証の営業日カレンダーから計算。",
       "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
       "result": null,
-      "date_stable_days": 56
+      "date_stable_days": 57
     },
     {
       "id": "anomaly_us_january_barometer_2028",
@@ -12320,7 +12365,7 @@
       "description": "January Barometer（1月の株価で1年が決まる）＋ January Effect（小型株が1月に上昇しやすい）。米国を代表するアノマリー。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2027-12",
@@ -12335,7 +12380,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_january_effect_2028",
@@ -12350,7 +12395,7 @@
       "description": "1月（特に小型株）は値上がりしやすいとされる経験則。新年の新規資金流入や、前年末の節税売り（損出し）一巡後の買い戻しが背景とされる。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2027-12",
@@ -12365,7 +12410,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-01-07",
@@ -12380,7 +12425,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-01-21",
@@ -12395,7 +12440,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-01",
@@ -12410,7 +12455,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_setsubun_tenjo_2028",
@@ -12425,7 +12470,7 @@
       "description": "「節分天井・彼岸底」の天井側。2月上旬（節分ごろ）に高値をつけやすいという古くからの経験則。年明けの上昇が一服しやすい時期とされる。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-01",
@@ -12440,7 +12485,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-02-04",
@@ -12455,7 +12500,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-02-18",
@@ -12470,7 +12515,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-02",
@@ -12485,7 +12530,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-03-03",
@@ -12500,7 +12545,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-02",
@@ -12515,7 +12560,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-03-17",
@@ -12530,7 +12575,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_higan_zoko_2028",
@@ -12545,7 +12590,7 @@
       "description": "「節分天井・彼岸底」の底側。春の彼岸（3月中旬〜下旬）に安値をつけやすいとされる。年度末の益出し・損出し売りが一巡し、反発に向かいやすい時期。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-03",
@@ -12560,7 +12605,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-03",
@@ -12575,7 +12620,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-04-07",
@@ -12590,7 +12635,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-04-21",
@@ -12605,7 +12650,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_sell_in_may_2028",
@@ -12620,7 +12665,7 @@
       "description": "「Sell in May（5月に売れ）」。5月〜夏にかけて株価が軟調になりやすいという経験則。原文は『Sell in May and go away, come back on St. Leger's day（9月中旬）』。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-04",
@@ -12635,7 +12680,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-04",
@@ -12650,7 +12695,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-05-05",
@@ -12665,7 +12710,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-05-19",
@@ -12680,7 +12725,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-05",
@@ -12695,7 +12740,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-06-02",
@@ -12710,7 +12755,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-05",
@@ -12725,7 +12770,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-06-23",
@@ -12740,7 +12785,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-06",
@@ -12755,7 +12800,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-06",
@@ -12770,7 +12815,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-07-07",
@@ -12785,7 +12830,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_etf_bunpai_2028",
@@ -12800,7 +12845,7 @@
       "description": "国内の日経平均・TOPIX連動ETFの決算が7月上旬（7/8・7/10）に集中し、運用会社が分配金の原資を作るための機械的な先物売りが出やすい。数千億円規模の需給イベントで、例年7/7〜7/10ごろは上値が重くなりやすいとされる。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-07-21",
@@ -12815,7 +12860,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-07",
@@ -12830,7 +12875,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-07",
@@ -12845,7 +12890,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-08-04",
@@ -12860,7 +12905,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_natsugare_2028",
@@ -12875,7 +12920,7 @@
       "description": "夏枯れ相場。お盆前後は機関投資家の夏休みで市場参加者が減り出来高が細る。値動きが軽くなり、薄商いの中で突発材料に振れやすい。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-08-18",
@@ -12890,7 +12935,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-09-01",
@@ -12905,7 +12950,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_us_september_effect_2028",
@@ -12920,7 +12965,7 @@
       "description": "September Effect。9月は歴史的に米国株が最も弱い月とされる経験則。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-08",
@@ -12935,7 +12980,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-08",
@@ -12950,7 +12995,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-09-22",
@@ -12965,7 +13010,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-09",
@@ -12980,7 +13025,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-09",
@@ -12995,7 +13040,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-10-06",
@@ -13010,7 +13055,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-10-20",
@@ -13025,7 +13070,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_halloween_2028",
@@ -13040,7 +13085,7 @@
       "description": "ハロウィン効果。10月末〜翌年4月は相対的に株価パフォーマンスが良いとされる（『Sell in May』の裏返し）。10月末は買い場とする見方。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-10",
@@ -13055,7 +13100,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-11-03",
@@ -13070,7 +13115,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-10",
@@ -13085,7 +13130,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-11-17",
@@ -13100,7 +13145,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_nfp_2028-12-01",
@@ -13115,7 +13160,7 @@
       "description": "非農業部門雇用者数(NFP)、失業率、平均時給。FRB政策の最重要指標。",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_mfg_2028-11",
@@ -13130,7 +13175,7 @@
       "description": "全米の製造業購買担当者への調査（PMI）。50が好況/不況の分かれ目。月初一番乗りの景況指標で相場が動きやすい。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "us_ism_svc_2028-11",
@@ -13145,7 +13190,7 @@
       "description": "サービス業など非製造業の購買担当者調査（PMI）。50が好況/不況の分かれ目。米経済はサービス業が主体のため注目度が高い。",
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "jp_cpi_2028-12-22",
@@ -13160,7 +13205,7 @@
       "description": "総務省統計局発表。日銀の利上げ判断材料。",
       "source_url": "https://www.stat.go.jp/data/cpi/",
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_us_santa_rally_2028",
@@ -13175,7 +13220,7 @@
       "description": "Santa Claus Rally。12月最終5営業日〜翌年1月最初の2営業日にかけて株価が上昇しやすいとされる経験則。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_jp_toubi_2028",
@@ -13190,7 +13235,7 @@
       "description": "掉尾（とうび）の一振。年末最終週に株価が上昇しやすいとされる経験則。節税売り一巡・新年への期待・大納会に向けたご祝儀相場が背景。",
       "source_url": null,
       "result": null,
-      "date_stable_days": 63
+      "date_stable_days": 64
     },
     {
       "id": "anomaly_us_january_barometer_2029",

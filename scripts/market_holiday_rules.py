@@ -98,3 +98,17 @@ def us_rule_closed(year: int) -> set[date]:
     if date(year, 1, 1).weekday() != 5:
         out.add(observed(date(year, 1, 1)))
     return out
+
+
+def is_us_market_open(d: date) -> bool:
+    """米国の取引所が開いている日か"""
+    return d.weekday() < 5 and d not in us_rule_closed(d.year)
+
+
+def us_early_closes(year: int) -> set[date]:
+    """13:00 で引ける日: 感謝祭の翌日・独立記念日の前日（7/3）・クリスマスイブ（いずれも開いている日だけ）。
+    7/3 は、独立記念日当日が平日（火〜金）の年だけ短縮になる"""
+    out = {_nth_weekday(year, 11, 3, 4) + timedelta(days=1), date(year, 12, 24)}
+    if date(year, 7, 4).weekday() in (1, 2, 3, 4):
+        out.add(date(year, 7, 3))
+    return {d for d in out if is_us_market_open(d)}

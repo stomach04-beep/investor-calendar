@@ -20,6 +20,8 @@ from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from market_holiday_rules import is_us_market_open, jp_rule_closed
+
 JP_HOLIDAYS_PATH = Path(__file__).resolve().parents[1] / "data" / "jp_market_holidays.json"
 
 
@@ -31,7 +33,7 @@ class ReleaseRule:
     tz: str             # IANA タイムゾーン（現地時刻はこのタイムゾーンで持つ）
     hour: int
     minute: int
-    market: str         # 営業日判定に使う市場 "JP" / "US"
+    market: str         # 営業日判定 "JP"=東証 / "US"=米国の役所（統計の公表） / "NYSE"=米国の取引所
     open_day: bool = True   # 土日・休場日に乗ったら誤りとみなすか
 
     @property
@@ -53,6 +55,9 @@ _RULES: list[tuple[str, ReleaseRule]] = [
     ("jp_market_okatsu_", ReleaseRule("jp_okatsu", "大発会（寄り付き）", "Asia/Tokyo", 9, 0, "JP")),
     ("jp_market_onoukai_", ReleaseRule("jp_onoukai", "大納会（大引け）", "Asia/Tokyo", 15, 30, "JP")),
     ("jp_majorsq_", ReleaseRule("jp_majorsq", "日メジャーSQ（寄り付き）", "Asia/Tokyo", 9, 0, "JP")),
+    # 米国の取引所（引けの時刻）
+    ("us_quadwitch_", ReleaseRule("us_quadwitch", "米クアドラプル・ウィッチング", "America/New_York", 16, 0, "NYSE")),
+    ("us_earlyclose_", ReleaseRule("us_earlyclose", "米国株の短縮取引", "America/New_York", 13, 0, "NYSE")),
     # 米国（いずれも米東部時間。夏冬時間は zoneinfo が自動で切り替える）
     ("us_cpi_", ReleaseRule("us_cpi", "米CPI", "America/New_York", 8, 30, "US")),
     ("us_ppi_", ReleaseRule("us_ppi", "米PPI", "America/New_York", 8, 30, "US")),
@@ -146,7 +151,10 @@ def is_jp_open(d: date) -> bool:
         return False
     if (d.month == 12 and d.day == 31) or (d.month == 1 and d.day <= 3):
         return False
-    return d not in jp_closed_days()[0]
+    closed, until = jp_closed_days()
+    if until is None or d > until:
+        return d not in jp_rule_closed(d.year)   # 表より先の年は祝日法の規則で計算する（推定）
+    return d not in closed
 
 
 def jp_calendar_known(d: date) -> bool:
@@ -165,7 +173,7 @@ def is_us_open(d: date) -> bool:
 
 def is_open(rule: ReleaseRule, d: date) -> bool:
     """規則の市場でその日が営業日か。"""
-    return is_jp_open(d) if rule.market == "JP" else is_us_open(d)
+    return {"JP": is_jp_open, "US": is_us_open, "NYSE": is_us_market_open}[rule.market](d)
 
 
 def jp_shift_open_days(d: date, n: int) -> date:

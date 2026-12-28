@@ -200,7 +200,14 @@ jobs:
             exit 0
           fi
           git commit -m "chore: investor_events.json 自動更新 (run #${{ github.run_number }})"
-          git push
+          # 同期の最中に別の変更がマージされると push がはじかれる（2026-12-29 に発生）。最新に載せ直して3回まで送り直す
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "push がはじかれたので最新に載せ直す（$i 回目）"
+            git pull --rebase origin main
+          done
+          echo "::error::3回とも push できなかった"
+          exit 1
 
       - name: 結果サマリー出力
         if: always()

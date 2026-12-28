@@ -62,7 +62,7 @@ jobs:
       - name: update_market_holidays.py 実行（東証の休場日表を公式から月1回更新 - ベストエフォート）
         # 後ろの決算日・権利付き最終日の計算がこの表を読むので先に動かす。今月確認済みなら何もしない
         continue-on-error: true
-        run: python scripts/update_market_holidays.py
+        run: python scripts/update_market_holidays.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}   # 手動起動のときは月1回の印を無視して取り直す
 
       - name: build_events.py 実行
         env:

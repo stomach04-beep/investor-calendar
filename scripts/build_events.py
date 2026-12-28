@@ -82,6 +82,10 @@ def build(target_years: list[int]) -> dict:
     ]
     # 途中の年が抜けたシード（[..., 2027, 2029]）でも後続の定期イベントが全年そろうよう埋める
     covered = set(fill_year_gaps(seed.get("covered_years", [])))
+    # 今年と来年は必ず対象にする（行がある年だけに任せると、年が進んでも対象が伸びず予定が切れる）
+    this_year = datetime.now(timezone.utc).year
+    if covered and max(covered) < this_year + 1:
+        covered = set(fill_year_gaps(covered | {this_year + 1}))
 
     if not seed_events:
         raise RuntimeError("seed JSON に events がありません")

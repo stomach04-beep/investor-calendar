@@ -15,6 +15,7 @@ name: Investor Calendar Sync
 #   4. fetch_schedules.py : 米PCE(BEA)/米CPI(BLS)/全国CPI(ルール計算)/米雇用統計/米PPI/
 #                           米GDP(BEA)/米小売売上高(Census)/ISM(ルール計算) を取得（ベストエフォート）
 #   4b. fetch_anomalies.py: 相場アノマリー（節分天井・セルインメイ等）を暦計算で生成（AI呼び出しなし）
+#   4b2. fetch_market_days.py: 日米SQ・米国の短縮取引・毎年の予定（決算シーズン等）の推定を計算で生成
 #   4c. fetch_earnings.py : 保有株/ウォッチ銘柄の決算日時を取得
 #                           （日付=JPX公式/Nasdaq(時間帯あり=確定・なし=見込み)/yfinance/予測、
 #                             曜日のクセで補正。時刻=J-Quants開示実績・Yahooと8-K受理の早い方）
@@ -107,6 +108,10 @@ jobs:
         # 内閣府・日銀・総務省の公表予定と東証の休場日表から作る。公式から読めた値だけを確定にする
         continue-on-error: true
         run: python scripts/fetch_jp_schedules.py
+
+      - name: fetch_market_days.py 実行（日米SQ・米国の短縮取引・毎年の予定の推定 - 計算だけ・AI呼び出しなし）
+        continue-on-error: true
+        run: python scripts/fetch_market_days.py
 
       - name: fetch_anomalies.py 実行（相場アノマリーを暦計算で生成・AI呼び出しなし）
         continue-on-error: true

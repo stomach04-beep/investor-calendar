@@ -103,7 +103,8 @@ def _run(monkeypatch, tmp_path, current, fetch):
 
 
 def _pages(url):
-    return {um.CAO_URL: CAO_RAW, um.JPX_URL: JPX_HTML.encode(), um.NYSE_URL: NYSE_HTML.encode()}[url]
+    return {um.CAO_URL: CAO_RAW, um.JPX_URL: JPX_HTML.encode(), um.NYSE_URL: NYSE_HTML.encode() + b"Core Trading Session: 9:30 a.m. to 4:00 p.m. ET",
+            um.JPX_HOURS_URL: (FIX / "jpx_hours_2026-12-29.html").read_bytes()}[url]
 
 
 def _down(url):

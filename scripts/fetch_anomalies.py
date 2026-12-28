@@ -21,12 +21,14 @@ from __future__ import annotations
 
 import argparse
 import sys
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import load_canonical_events, load_tmp, write_tmp, log  # noqa: E402
+from market_holiday_rules import is_us_market_open  # noqa: E402
+from release_rules import is_jp_open  # noqa: E402
 
 JST = ZoneInfo("Asia/Tokyo")
 ET = ZoneInfo("America/New_York")
@@ -36,7 +38,7 @@ ET = ZoneInfo("America/New_York")
 #   key        : id に使う識別子（年が付いて anomaly_{key}_{year}）
 #   title      : カレンダー表示名
 #   country    : "JP" / "US"
-#   month, day : その年の代表日（経験則の目安。厳密な日ではなく節目）
+#   month, day : その年の代表日（経験則の目安。休場に当たる年は anchor_date が開いている日へ寄せる）
 #   tz         : "JST"(09:00 寄り付き) / "ET"(09:30 NY寄り付き)
 #   description : 由来の説明（平易な日本語）
 # ----------------------------------------------------------------------
@@ -79,6 +81,23 @@ ANOMALIES = [
 ]
 
 
+def anchor_date(key: str, country: str, year: int, month: int, day: int) -> date:
+    """その年の節目の日。休場なら開いている日へ寄せる（土日・休場に印が付くと、いつ動くか分からないため）"""
+    is_open = is_jp_open if country == "JP" else is_us_market_open
+    d = date(year, month, day)
+    if key == "us_santa_rally":            # 定義どおり、12月の最後の5営業日の初日
+        d, n = date(year, 12, 31), 0
+        while True:
+            n += is_open(d)
+            if n == 5:
+                return d
+            d -= timedelta(days=1)
+    step = -1 if key == "jp_halloween" else 1   # 「10月末」だけは前の営業日、ほかは次の営業日
+    while not is_open(d):
+        d += timedelta(days=step)
+    return d
+
+
 def build_anomaly_event(spec: tuple, year: int) -> dict:
     """1アノマリー定義から events JSON 形式の1件を作る。"""
     key, title, country, month, day, tzkey, description = spec
@@ -90,7 +109,8 @@ def build_anomaly_event(spec: tuple, year: int) -> dict:
         tz = ET
         tzname = "America/New_York"
         hour, minute = 9, 30         # NY 寄り付き
-    local_dt = datetime(year, month, day, hour, minute, tzinfo=tz)
+    d = anchor_date(key, country, year, month, day)
+    local_dt = datetime(d.year, d.month, d.day, hour, minute, tzinfo=tz)
     utc_dt = local_dt.astimezone(ZoneInfo("UTC"))
     return {
         "id": f"anomaly_{key}_{year}",

@@ -5,6 +5,7 @@
   - 内閣府「国民の祝日」CSV   … 祝日。翌年分は例年2月ごろに載る
   - 日本取引所グループの休業日一覧 … 東証が実際に休む日（年末年始を含む）
   - NYSE の休場日一覧          … 米国側の規則が今も合っているかの確認だけに使う
+  - 東証・NYSE の取引時間      … アプリに書いてある時間から変わっていないかの確認だけに使う
 
 毎日の sync から呼ばれるが、その月に成功していれば何もしない（月1回だけの cron は、
 一度飛ぶと1か月の穴になるため。失敗した月は翌日にまた試す）。
@@ -35,6 +36,7 @@ OUT_PATH = DATA_DIR / "jp_market_holidays.json"
 CAO_URL = "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
 JPX_URL = "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
 NYSE_URL = "https://www.nyse.com/markets/hours-calendars"
+JPX_HOURS_URL = "https://www.jpx.co.jp/equities/trading/domestic/01.html"
 
 JST = timezone(timedelta(hours=9))
 YEAR_COUNT = range(10, 31)     # 1年の祝日・休業日の数として正常な範囲（実データは15〜22）
@@ -42,6 +44,9 @@ WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", 
 MIN_CAO_ROWS = 1000            # 内閣府CSVの最低行数（今は1067。途中で切れたファイルを弾く）
 OVERDUE_DAYS = 40              # 確認できない日がこれだけ続いたら知らせる（1〜2日の通信失敗では鳴らさない）
 RULE_APPS = "投資家カレンダー・バーゲン指標チェッカー・先回りレーダー"   # 規則をコードに持つアプリ（表示名）
+
+
+HOURS_APPS = "買い時アラート・MarketThermo・セクター先行シグナル・REIT見取り図・投資家カレンダー・投資家ウォッチ・模擬売買"
 
 
 class SourceError(Exception):
@@ -160,6 +165,18 @@ def us_rule_diff(nyse: dict[int, set[date]], doubtful: set[date]) -> list[date]:
     return sorted(d for d in diff if all(abs((d - x).days) > 1 for x in doubtful))
 
 
+def hours_problems(jpx_html: str, nyse_html: str) -> list[str]:
+    """公式の取引時間が、アプリに書いてある時間（東証 9:00-11:30・12:30-15:30、米国 9:30-16:00）のままか"""
+    def text(html: str) -> str:
+        return re.sub(r"\s+", " ", BeautifulSoup(html, "html.parser").get_text(" ", strip=True))
+    out = []
+    if not all(h in text(jpx_html) for h in ("9:00-11:30", "12:30-15:30")):
+        out.append("東証")
+    if "Core Trading Session: 9:30 a.m. to 4:00 p.m. ET" not in text(nyse_html):
+        out.append("米国")
+    return [f"{m}の取引時間の公式の書き方が変わった。時間の変更ならアプリを直す: {HOURS_APPS}" for m in out]
+
+
 def is_due(current: dict, today: date) -> bool:
     """今月まだ確認に成功していないか"""
     return str(current.get("last_checked", ""))[:7] != today.isoformat()[:7]
@@ -205,14 +222,16 @@ def main() -> int:
 
     # 米国は表を配っていないので、規則が今も合っているかだけを見る（読めなくても日本側の更新は止めない）
     try:
-        diff = us_rule_diff(*parse_nyse(fetch(NYSE_URL).decode("utf-8", "replace")))
+        nyse_html = fetch(NYSE_URL).decode("utf-8", "replace")
+        notes += hours_problems(fetch(JPX_HOURS_URL).decode("utf-8", "replace"), nyse_html)
+        diff = us_rule_diff(*parse_nyse(nyse_html))
         if diff:
             notes.append(f"米国の休場日の計算が公式と違う（{'・'.join(map(str, diff))}）。"
                          "scripts/market_holiday_rules.py と投資家カレンダーのアプリを直す")
         else:
             log("  休場日表: 米国の規則は NYSE の公式と一致")
     except (SourceError, requests.RequestException, ValueError) as e:
-        notes.append(f"NYSE の休場日を確認できなかった（{e if isinstance(e, SourceError) else type(e).__name__}）")
+        notes.append(f"NYSE の休場日・取引時間を確認できなかった（{e if isinstance(e, SourceError) else type(e).__name__}）")
 
     if new["closed"] == current.get("closed") and new["coverage_until"] == current.get("coverage_until"):
         new["generated_at"] = current.get("generated_at", new["generated_at"])   # 中身が同じなら作成日は変えない

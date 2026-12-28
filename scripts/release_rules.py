@@ -122,7 +122,7 @@ _jp_closed_cache: tuple[set[date], date | None] | None = None
 def jp_closed_days() -> tuple[set[date], date | None]:
     """東証の休場日（平日の祝日）と、表が有効な最終日を返す。
 
-    元データは data/jp_market_holidays.json（J-Quants の取引カレンダー由来）。
+    元データは data/jp_market_holidays.json（取引所と内閣府の公式一覧。update_market_holidays.py が月1回更新）。
     年末年始（12/31〜1/3）は表に無くても必ず休場として扱う（東証の定め）。
     """
     global _jp_closed_cache

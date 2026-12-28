@@ -7,6 +7,7 @@ name: Investor Calendar Sync
 # UTC = JST - 9h → 21:35 UTC = 06:35 JST 翌朝。
 #
 # パイプライン:
+#   0. update_market_holidays.py : 東証の休場日表を公式から月1回作り直す（AI呼び出しなし）
 #   1. build_events.py    : seed JSON をもとに events を構築（必要なら年シフト）
 #   2. fetch_fomc.py      : FRB公式から FOMC 会合日を取得（ベストエフォート）
 #   2b. fetch_fomc_minutes.py : FOMC日程から議事要旨公表日(+21日)を逆算
@@ -56,6 +57,11 @@ jobs:
 
       - name: 依存パッケージのインストール
         run: pip install -r requirements.txt
+
+      - name: update_market_holidays.py 実行（東証の休場日表を公式から月1回更新 - ベストエフォート）
+        # 後ろの決算日・権利付き最終日の計算がこの表を読むので先に動かす。今月確認済みなら何もしない
+        continue-on-error: true
+        run: python scripts/update_market_holidays.py
 
       - name: build_events.py 実行
         env:
@@ -179,7 +185,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # official_schedule_cache.json = fetch_schedules.py が公式から取れた日程を貯める控え
           # （公式取得に失敗した日のフォールバック用。ここでコミットしないと翌日に引き継がれない）
-          git add data/investor_events.json
+          # jp_market_holidays.json も足す（足さないと更新が毎回捨てられ、緑のまま古くなる）
+          git add data/investor_events.json data/jp_market_holidays.json
           if [ -f data/official_schedule_cache.json ]; then
             git add data/official_schedule_cache.json
           fi

@@ -63,6 +63,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from nasdaq_earnings import nasdaq_earnings_map  # noqa: E402
+from market_holiday_rules import us_rule_closed  # noqa: E402
 from us_earnings_time import us_earnings_time_map  # noqa: E402
 from common import (  # noqa: E402
     NotionClient,
@@ -606,7 +607,7 @@ _jp_closed_until: date | None = None
 def jp_closed_days() -> set[date]:
     """東証が休場する平日（祝日）の集合。data/jp_market_holidays.json から読む。
 
-    元データは J-Quants の取引カレンダー（＝JPX の営業日区分）。約1年先まで。
+    元データは取引所と内閣府の公式一覧（update_market_holidays.py が月1回作り直す）。
     切れたら警告を出す（→ health-watchdog が LINE 通知）。
     """
     global _jp_closed, _jp_closed_until
@@ -621,7 +622,7 @@ def jp_closed_days() -> set[date]:
         log(f"  東証休場日 {len(_jp_closed)} 件（{until} まで）")
         if _jp_closed_until and (_jp_closed_until - date.today()).days < 120:
             msg = (f"東証休場日リストの期限が近い（{until} まで）。"
-                   f"jquants-bulk の trading_calendar から作り直すこと")
+                   f"月1回の自動更新 update_market_holidays.py が効いているか確認すること")
             log(f"::warning::{msg}")
             record_fetch_warning("fetch_earnings", msg)
     except FileNotFoundError:
@@ -636,10 +637,9 @@ def closed_days(market: str, years: tuple[int, ...]) -> set[date]:
     if market == "日本":
         return jp_closed_days()
     try:
-        from fetch_schedules import us_federal_holidays  # 遅延import（重いので必要時だけ）
         out: set[date] = set()
         for y in years:
-            out |= us_federal_holidays(y)
+            out |= us_rule_closed(y)   # 連邦の祝日でなく取引所の休場日（聖金曜日を含む）
         return out
     except Exception:
         return set()

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-29",
-  "last_checked": "2026-12-29",
+  "last_checked": "2027-01-01",
   "source": "日本取引所グループの休業日一覧と内閣府の祝日CSV（scripts/update_market_holidays.py が月1回作る）",
   "note": "平日なのに東証が休場の日（祝日・年末年始）だけを列挙。土日はコード側で判定する。",
   "coverage_until": "2027-12-31",
